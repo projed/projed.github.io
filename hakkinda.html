@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdinç Dönmez | Eğitmen</title>
+<meta name="description" content="Erdinç Dönmez - Vektörel Bilişim eğitmeni. Python ve Yapay Zeka eğitimleri.">
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 4rem 1rem 3rem;
+    background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+  }
+  .avatar {
+    width: 110px; height: 110px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.6rem; font-weight: 700; color: #fff;
+    margin: 0 auto 1rem;
+    border: 3px solid rgba(255,255,255,.6);
+  }
+  header h1 { font-size: 2.2rem; color: #fff; }
+  header p { color: #e0f2fe; margin-top: .4rem; }
+  nav {
+    display: flex; justify-content: center; gap: 1.5rem;
+    padding: 1rem; background: #0b1220;
+    position: sticky; top: 0;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  section { margin-bottom: 2.5rem; }
+  h2 {
+    color: var(--accent); margin-bottom: 1rem;
+    border-bottom: 1px solid #334155; padding-bottom: .4rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: var(--card); padding: 1.2rem;
+    border-radius: 12px; border: 1px solid #334155;
+    transition: transform .2s, border-color .2s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+  .card h3 { margin-bottom: .4rem; }
+  .card p { color: var(--muted); font-size: .95rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .tag {
+    background: #0b1220; border: 1px solid #334155;
+    padding: .3rem .8rem; border-radius: 999px; font-size: .9rem;
+  }
+  footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: .9rem; }
+  .fade { opacity: 0; transform: translateY(20px); transition: all .6s ease; }
+  .fade.show { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="avatar">ED</div>
+  <h1>Erdinç Dönmez</h1>
+  <p>Eğitmen &middot; Vektörel Bilişim</p>
+</header>
+
+<nav>
+  <a href="#hakkimda">Hakkımda</a>
+  <a href="#egitimler">Eğitimler</a>
+  <a href="#konular">Konular</a>
+  <a href="#iletisim">İletişim</a>
+</nav>
+
+<main>
+  <section id="hakkimda" class="fade">
+    <h2>Hakkımda</h2>
+    <p>
+      Merhaba, ben Erdinç Dönmez. Vektörel Bilişim kursunda eğitmenlik yapıyorum.
+      Öğrencilerime Python ve Yapay Zeka gibi konularda uygulamalı, adım adım
+      eğitimler veriyorum. Bu sayfa, öğrencilerimle birlikte GitHub üzerinde
+      yürüttüğümüz web projesi kapsamında hazırlanmıştır.
+    </p>
+    <!-- Buraya kendi özgeçmişinizden 2-3 cümle ekleyebilirsiniz. -->
+  </section>
+
+  <section id="egitimler" class="fade">
+    <h2>Verdiğim Eğitimler</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Python</h3>
+        <p>Temelden ileri seviyeye programlama, veri işleme ve otomasyon.</p>
+      </div>
+      <div class="card">
+        <h3>Yapay Zeka</h3>
+        <p>Yapay zeka kavramları, araçları ve uygulamalı örnekler.</p>
+      </div>
+      <div class="card">
+        <h3>Web Geliştirme</h3>
+        <p>HTML, CSS, JavaScript ve GitHub Pages ile site yayınlama.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="konular" class="fade">
+    <h2>Konular</h2>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">Yapay Zeka</span>
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Git &amp; GitHub</span>
+    </div>
+  </section>
+
+  <section id="iletisim" class="fade">
+    <h2>İletişim</h2>
+    <p>Eğitimler hakkında bilgi için Vektörel Bilişim kursu üzerinden bana ulaşabilirsiniz.</p>
+    <!-- E-posta veya sosyal medya bağlantılarınızı buraya ekleyin. -->
+  </section>
+</main>
+
+<footer>
+  &copy; <span id="yil"></span> Erdinç Dönmez
+</footer>
+
+<script>
+  document.getElementById("yil").textContent = new Date().getFullYear();
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("show"); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".fade").forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
